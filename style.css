@@ -41,8 +41,8 @@ a:hover{text-decoration-thickness:2px}
 .flow>*+*{margin-top:18px}
 .pale{background:var(--pale)}
 .split{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(28px,5vw,80px);align-items:center}
-.split img{width:100%;max-height:560px;object-fit:cover}
-.owned>*+*{margin-top:28px}
+.owned{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:28px clamp(28px,4vw,64px);margin-top:30px}
+.owned>div{border-top:3px solid var(--forest);padding-top:18px}
 .owned h3+p{margin-top:6px}
 .facts{display:grid;gap:26px}
 .facts div{display:flex;flex-direction:column-reverse}
@@ -51,12 +51,13 @@ a:hover{text-decoration-thickness:2px}
 .bottom{background:var(--forest);color:#fff;padding:clamp(40px,4.5vw,64px) var(--gutter);display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:32px}
 .bottom h2{font-size:26px;margin-bottom:10px}
 .bottom a{color:#fff}
+.bottom p+p{margin-top:10px}
 .bottom li a{display:inline-block;padding:3px 0}
 .bottom :focus-visible,.intro :focus-visible{outline-color:#fff}
 .phone{font-weight:700;white-space:nowrap}
 
 @media(max-width:760px){
-  .intro,.split,.bottom{grid-template-columns:minmax(0,1fr)}
+  .intro,.split,.owned,.bottom{grid-template-columns:minmax(0,1fr)}
   .intro>div{padding:34px var(--gutter)}
   .intro img{height:66vw}
   .logo img{width:116px}
