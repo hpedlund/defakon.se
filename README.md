@@ -8,7 +8,7 @@ The website for Defakon Renting AB: two plain HTML pages and a stylesheet. There
 
 ## Publishing
 
-GitHub Pages serves the `main` branch as it is: under Settings > Pages, choose "Deploy from a branch", then `main` and `/ (root)`.
+Every change on `main` is published as it is by `.github/workflows/publish.yml`. Under Settings > Pages, the source must be GitHub Actions.
 
 When the site moves to defakon.se, remove the `noindex` line from both pages. The domain's DNS is managed in Microsoft 365: change only the website records and leave every email record as it is.
 
